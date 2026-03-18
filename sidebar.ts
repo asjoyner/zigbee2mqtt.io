@@ -30,6 +30,7 @@ export const sidebar: SidebarOptions = {
                 '/guide/configuration/block-pass-list.md',
                 '/guide/configuration/ota-device-updates.md',
                 '/guide/configuration/device-availability.md',
+                '/guide/configuration/group-bind-enforcement.md',
                 '/guide/configuration/homeassistant.md',
                 '/guide/configuration/more-config-options.md',
                 '/guide/configuration/configuration-update.md',
