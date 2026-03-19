@@ -18,8 +18,8 @@ frontend:
 ```yaml
 frontend:
     enabled: true
-    # Optional, default: zigbee2mqtt-frontend, possible: zigbee2mqtt-frontend, zigbee2mqtt-windfront
-    package: zigbee2mqtt-frontend
+    # Optional, default: zigbee2mqtt-windfront, possible: zigbee2mqtt-windfront, zigbee2mqtt-frontend
+    package: zigbee2mqtt-windfront
     # Optional, default: 8080
     port: 8080
     # Optional, empty by default to listen on both IPv4 and IPv6. Opens a unix socket when given a path instead of an address (e.g. '/run/zigbee2mqtt/zigbee2mqtt.sock')
